@@ -26,7 +26,7 @@ jobs:
           persist-credentials: false
 
       - name: Rebuild the contribution heatmaps
-        run: python3 scripts/generate_profile.py --calendar-only
+        run: node scripts/update-contributions.mjs
 
       - name: Publish changed heatmaps
         env:

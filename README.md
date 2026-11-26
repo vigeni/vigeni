@@ -2,8 +2,9 @@
 
 <!--
 Local preview: open assets/preview.html. It loads the same SVG images and link as this README.
-Regenerate the assets with Python 3.10 or later: python3 scripts/generate_profile.py
+Update the heatmaps with Node.js 22 or later: node scripts/update-contributions.mjs
 For offline development, pass --calendar-html with a saved copy of the public GitHub calendar.
+The terminal artwork and animations live in the SVG assets. The update script replaces only the marked contribution data.
 The workflow runs daily at 04:23 UTC and can be run manually from the Actions tab.
 It reads GitHub's anonymous public contribution calendar and uses the built-in GITHUB_TOKEN to publish updated assets.
 Actions must be enabled and the default branch must allow the workflow's bot to push changes.
