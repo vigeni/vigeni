@@ -108,7 +108,7 @@
   <rect x="36.5" y="724.5" width="767" height="161" rx="8" fill="#120D1B" stroke="#38254E"/>
   <g>
     <!-- contributions:start -->
-    <title>114 contributions from 2025-12-07 through 2026-12-06</title>
+    <title>118 contributions from 2025-12-07 through 2026-12-07</title>
     <text x="112.9" y="749" font-size="11" fill="#9683AD">Jan</text>
     <text x="179.4" y="749" font-size="11" fill="#9683AD">Feb</text>
     <text x="232.6" y="749" font-size="11" fill="#9683AD">Mar</text>
@@ -487,10 +487,11 @@
     <rect x="751.3" y="797.9" width="10.3" height="10.3" rx="2" fill="#1B1425"><title>2026-12-02: 0 contributions</title></rect>
     <rect x="751.3" y="811.2" width="10.3" height="10.3" rx="2" fill="#3B1764"><title>2026-12-03: 2 contributions</title></rect>
     <rect x="751.3" y="824.5" width="10.3" height="10.3" rx="2" fill="#6B21A8"><title>2026-12-04: 6 contributions</title></rect>
-    <rect x="751.3" y="824.5" width="10.3" height="10.3" rx="2" class="calendar-pulse" fill="#F0D5FF" opacity="0"/>
     <rect x="751.3" y="837.8" width="10.3" height="10.3" rx="2" fill="#1B1425"><title>2026-12-05: 0 contributions</title></rect>
     <rect x="764.6" y="758.0" width="10.3" height="10.3" rx="2" fill="#1B1425"><title>2026-12-06: 0 contributions</title></rect>
-    <text x="50" y="871" font-size="13" fill="#D8CDE8">114 contributions</text>
+    <rect x="764.6" y="771.3" width="10.3" height="10.3" rx="2" fill="#3B1764"><title>2026-12-07: 4 contributions</title></rect>
+    <rect x="764.6" y="771.3" width="10.3" height="10.3" rx="2" class="calendar-pulse" fill="#F0D5FF" opacity="0"/>
+    <text x="50" y="871" font-size="13" fill="#D8CDE8">118 contributions</text>
     <!-- contributions:end -->
     <text x="646" y="871" font-size="11" fill="#9683AD">Less</text>
     <rect x="681" y="861" width="10" height="10" rx="2" fill="#1B1425"/>
