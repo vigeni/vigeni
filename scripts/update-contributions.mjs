@@ -89,7 +89,7 @@ function contributionCount(count) {
   return `${NUMBER.format(count)} ${count === 1 ? 'contribution' : 'contributions'}`;
 }
 
-function renderGrid(weeks, x, y, step) {
+function renderGrid(weeks, x, y, step, latestActive) {
   const lines = [];
   const decimals = Number.isInteger(step) ? 0 : 1;
   const size = (step - 3).toFixed(decimals);
@@ -107,7 +107,6 @@ function renderGrid(weeks, x, y, step) {
     lines.push(label(x - 18, (y + row * step + 9).toFixed(decimals), name));
   }
 
-  const latestActive = weeks.flat().findLast(({ count }) => count > 0);
   for (const [column, week] of weeks.entries()) {
     const left = (x + column * step).toFixed(decimals);
     for (const day of week) {
@@ -129,9 +128,10 @@ function renderCalendar({ days, total }, { x, rows, step, totalX, totalY }) {
     if (weeks.length === 0 || day.date.getUTCDay() === 0) weeks.push([]);
     weeks.at(-1).push(day);
   }
+  const latestActive = days.findLast(({ count }) => count > 0);
   const columns = Math.ceil(weeks.length / rows.length);
   const grids = rows.flatMap((y, row) =>
-    renderGrid(weeks.slice(row * columns, (row + 1) * columns), x, y, step));
+    renderGrid(weeks.slice(row * columns, (row + 1) * columns), x, y, step, latestActive));
   const count = contributionCount(total);
   return [
     `<title>${count} from ${days[0].day} through ${days.at(-1).day}</title>`,
